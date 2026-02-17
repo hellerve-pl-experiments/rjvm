@@ -1,0 +1,11 @@
+[package]
+name = "rjvm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+classfile = { path = "../classfile" }
+interpreter = { path = "../interpreter" }
+loader = { path = "../loader" }

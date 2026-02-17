@@ -1,0 +1,19 @@
+[workspace]
+members = [
+  "rjvm",
+  "classfile",
+  "loader",
+  "runtime",
+  "interpreter",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.dependencies]
+anyhow = "1"
+thiserror = "1"
+zip = { version = "0.6", default-features = false, features = ["deflate"] }
